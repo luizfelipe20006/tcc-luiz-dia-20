@@ -1,0 +1,305 @@
+<!-- Declaração do tipo de documento HTML, indicando que é um documento HTML5 -->
+<!DOCTYPE html>
+
+<!-- Abertura da tag raiz <html>, com atributo lang definindo o idioma como português brasileiro -->
+<html lang="pt-BR">
+
+<!-- Abertura da seção <head>, que contém metadados sobre o documento -->
+<head>
+
+    <!-- Define a codificação de caracteres como UTF-8 para suportar caracteres especiais -->
+    <meta charset="UTF-8">
+
+    <!-- Define a viewport para dispositivos móveis, garantindo responsividade -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Define o título da página que aparece na aba do navegador -->
+    <title>Panela de Ferro - Receitas</title>
+
+    <!-- Link para um arquivo CSS externo chamado style.css para estilizar a página -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Link para o Font Awesome, uma biblioteca de ícones, hospedada no CDN para usar ícones como coração para likes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"> <!-- Para ícones de like e botões -->
+
+<!-- Fechamento da seção <head> -->
+</head>
+
+<!-- Abertura da seção <body>, que contém o conteúdo visível da página -->
+<body>
+
+    <!-- Abertura do cabeçalho da página -->
+    <header>
+
+        <!-- Título principal do site -->
+        <h1>Panela de Ferro</h1>
+
+        <!-- Subtítulo descritivo -->
+        <p>Seu site de receitas deliciosas</p>
+
+    <!-- Fechamento do cabeçalho -->
+    </header>
+
+    <!-- Navegação por abas, com classe 'tabs' para estilização -->
+    <nav class="tabs">
+
+        <!-- Botão para a aba 'Receitas', com classe 'tab-button active' (ativo por padrão), e onclick para mostrar a aba correspondente -->
+        <button class="tab-button active" onclick="showTab('receitas')">Receitas</button>
+
+        <!-- Botão para a aba 'Perfil', com classe 'tab-button', e onclick para mostrar a aba correspondente -->
+        <button class="tab-button" onclick="showTab('perfil')">Perfil</button>
+
+    <!-- Fechamento da navegação -->
+    </nav>
+
+    <!-- Abertura da seção principal <main>, que contém o conteúdo principal -->
+    <main>
+
+        <!-- Abertura da seção para a aba 'Receitas', com id 'receitas' e classes 'tab-content active' (visível por padrão) -->
+        <section id="receitas" class="tab-content active">
+
+            <!-- Título da seção de receitas -->
+            <h2>Receitas Populares</h2>
+
+            <!-- Abertura de um bloco para a primeira receita, com classe 'recipe' -->
+            <div class="recipe">
+
+                <!-- Título da receita -->
+                <h3>Feijoada Tradicional</h3>
+
+                <!-- Descrição breve da receita -->
+                <p>Uma receita clássica brasileira com carnes e feijão preto.</p>
+                
+                <!-- Subtítulo para ingredientes -->
+                <h4>Ingredientes (para 6 porções):</h4>
+
+                <!-- Lista não ordenada de ingredientes -->
+                <ul>
+
+                    <!-- Item da lista: quantidade e ingrediente -->
+                    <li>500g de feijão preto</li>
+
+                    <li>300g de carne seca</li>
+
+                    <li>200g de linguiça calabresa</li>
+
+                    <li>200g de paio</li>
+
+                    <li>1 pernil de porco</li>
+
+                    <li>2 folhas de louro</li>
+
+                    <li>Alho, cebola e sal a gosto</li>
+
+                <!-- Fechamento da lista -->
+                </ul>
+                
+                <!-- Subtítulo para modo de preparo -->
+                <h4>Modo de Preparo:</h4>
+
+                <!-- Lista ordenada de passos -->
+                <ol>
+
+                    <!-- Primeiro passo -->
+                    <li>Deixe o feijão de molho por 12 horas. Cozinhe com as carnes dessalgadas por 2 horas em panela de pressão.</li>
+
+                    <!-- Segundo passo -->
+                    <li>Refogue cebola e alho, adicione ao feijão e cozinhe por mais 30 minutos.</li>
+
+                    <!-- Terceiro passo -->
+                    <li>Sirva com arroz, couve refogada e laranja.</li>
+
+                <!-- Fechamento da lista -->
+                </ol>
+                
+                <!-- Div para interações, como likes e comentários -->
+                <div class="interactions">
+
+                    <!-- Botão de like, com ícone de coração do Font Awesome e contador inicial de 0 -->
+                    <button class="like-btn"><i class="fas fa-heart"></i> Like (0)</button>
+
+                    <!-- Div para comentários -->
+                    <div class="comments">
+
+                        <!-- Título da seção de comentários -->
+                        <h4>Comentários</h4>
+
+                        <!-- Campo de texto para inserir comentário -->
+                        <textarea placeholder="Deixe seu comentário..."></textarea>
+
+                        <!-- Botão para enviar o comentário -->
+                        <button>Enviar</button>
+
+                    <!-- Fechamento da div de comentários -->
+                    </div>
+
+                <!-- Fechamento da div de interações -->
+                </div>
+
+            <!-- Fechamento da div da primeira receita -->
+            </div>
+
+            <!-- Abertura de um bloco para a segunda receita -->
+            <div class="recipe">
+
+                <!-- Título da receita -->
+                <h3>Arroz com Pequi</h3>
+
+                <!-- Descrição breve -->
+                <p>Arroz aromático com pequi, típico do Centro-Oeste.</p>
+                
+                <!-- Subtítulo para ingredientes -->
+                <h4>Ingredientes (para 4 porções):</h4>
+
+                <!-- Lista de ingredientes -->
+                <ul>
+
+                    <li>2 xícaras de arroz</li>
+
+                    <li>10 frutos de pequi (frescos ou em conserva)</li>
+
+                    <li>200g de galinha caipira</li>
+
+                    <li>1 cebola picada</li>
+
+                    <li>2 dentes de alho</li>
+
+                    <li>Sal e cheiro-verde a gosto</li>
+
+                </ul>
+                
+                <!-- Subtítulo para modo de preparo -->
+                <h4>Modo de Preparo:</h4>
+
+                <!-- Lista de passos -->
+                <ol>
+
+                    <li>Refogue a galinha com cebola e alho até dourar. Adicione o pequi e refogue por 5 minutos.</li>
+
+                    <li>Acrescente o arroz e 4 xícaras de água, cozinhe em fogo baixo por 20 minutos.</li>
+
+                    <li>Tempere com sal e cheiro-verde antes de servir.</li>
+
+                </ol>
+                
+                <!-- Div de interações, similar à primeira receita -->
+                <div class="interactions">
+
+                    <button class="like-btn"><i class="fas fa-heart"></i> Like (0)</button>
+
+                    <div class="comments">
+
+                        <h4>Comentários</h4>
+
+                        <textarea placeholder="Deixe seu comentário..."></textarea>
+
+                        <button>Enviar</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Abertura de um bloco para a terceira receita -->
+            <div class="recipe">
+
+                <!-- Título da receita -->
+                <h3>Bolo de Milho</h3>
+
+                <!-- Descrição breve -->
+                <p>Bolo fofinho e doce, perfeito para o café da manhã.</p>
+                
+                <!-- Subtítulo para ingredientes -->
+                <h4>Ingredientes (para 8 porções):</h4>
+
+                <!-- Lista de ingredientes -->
+                <ul>
+
+                    <li>1 lata de milho verde</li>
+
+                    <li>1 xícara de leite</li>
+
+                    <li>3 ovos</li>
+
+                    <li>1 xícara de açúcar</li>
+
+                    <li>1/2 xícara de óleo</li>
+
+                    <li>1 xícara de fubá</li>
+
+                    <li>1 xícara de farinha de trigo</li>
+
+                    <li>1 colher de fermento em pó</li>
+
+                </ul>
+                
+                <!-- Subtítulo para modo de preparo -->
+                <h4>Modo de Preparo:</h4>
+
+                <!-- Lista de passos -->
+                <ol>
+
+                    <li>Bata no liquidificador o milho, leite, ovos, açúcar e óleo até ficar homogêneo.</li>
+
+                    <li>Adicione o fubá, farinha e fermento, misture delicadamente.</li>
+
+                    <li>Asse em forma untada a 180°C por 40 minutos ou até dourar.</li>
+
+                </ol>
+                
+                <!-- Div de interações -->
+                <div class="interactions">
+
+                    <button class="like-btn"><i class="fas fa-heart"></i> Like (0)</button>
+
+                    <div class="comments">
+
+                        <h4>Comentários</h4>
+
+                        <textarea placeholder="Deixe seu comentário..."></textarea>
+
+                        <button>Enviar</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        <!-- Fechamento da seção de receitas -->
+        </section>
+
+        <!-- Abertura da seção para a aba 'Perfil', com id 'perfil' e classe 'tab-content' (inicialmente oculta) -->
+        <section id="perfil" class="tab-content">
+
+            <!-- Título da seção de perfil -->
+            <h2>Meu Perfil</h2>
+
+            <!-- Div para o conteúdo do perfil -->
+            <div class="profile">
+
+                <!-- Imagem de perfil, usando um placeholder -->
+                <img src="https://via.placeholder.com/150x150?text=Perfil" alt="Foto de Perfil" class="profile-img">
+
+                <!-- Nome do usuário -->
+                <h3>João Silva</h3>
+
+                <!-- Descrição do perfil -->
+                <p>Apaixonado por culinária brasileira. Compartilho receitas caseiras há 5 anos!</p>
+
+                <!-- Botão para editar o perfil -->
+                <button class="edit-btn">Editar Perfil</button>
+
+            <!-- Fechamento da div de perfil -->
+            </div>
+
+        <!-- Fechamento da seção de perfil -->
+        </section>
+
+    <!-- Fechamento da seção principal <main> -->
+    </main>
+
+    <script src="script.js"></script> 
+
+</body>

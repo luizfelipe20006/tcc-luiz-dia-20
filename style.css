@@ -1,0 +1,243 @@
+/* Reset e configurações gerais */
+/* Seletor universal * para resetar margens e paddings de todos os elementos */
+* {
+    margin: 0; /* Remove margens padrão */
+    padding: 0; /* Remove paddings padrão */
+    box-sizing: border-box; /* Inclui padding e border no cálculo da largura/altura total */
+}
+
+/* Estilos para o corpo da página */
+body {
+    font-family: Arial, sans-serif; /* Define a família de fontes como Arial, com fallback sans-serif */
+    background-color: #001F3F; /* Define a cor de fundo como azul escuro */
+    color: #FFFFFF; /* Define a cor do texto como branco */
+    line-height: 1.6; /* Define o espaçamento entre linhas para melhorar a legibilidade */
+}
+
+/* Header */
+/* Estilos para o cabeçalho */
+header {
+    background-color: #003366; /* Define a cor de fundo do cabeçalho como azul mais claro */
+    text-align: center; /* Centraliza o texto no cabeçalho */
+    padding: 20px; /* Adiciona padding interno de 20px */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3); /* Adiciona sombra ao cabeçalho para profundidade */
+}
+
+/* Estilos para o título h1 dentro do header */
+header h1 {
+    font-size: 2.5em; /* Define o tamanho da fonte como 2.5 vezes o padrão */
+    color: #FFFFFF; /* Define a cor do texto como branco */
+}
+
+/* Estilos para o parágrafo dentro do header */
+header p {
+    font-size: 1.2em; /* Define o tamanho da fonte como 1.2 vezes o padrão */
+    opacity: 0.8; /* Define a opacidade do texto para 80%, tornando-o semi-transparente */
+}
+
+/* Navegação de abas */
+/* Estilos para a navegação de abas */
+.tabs {
+    display: flex; /* Usa flexbox para layout horizontal */
+    justify-content: center; /* Centraliza os itens horizontalmente */
+    background-color: #001F3F; /* Define a cor de fundo como azul escuro */
+    padding: 10px 0; /* Adiciona padding vertical de 10px */
+    border-bottom: 2px solid #003366; /* Adiciona uma borda inferior sólida */
+}
+
+/* Estilos para os botões de aba */
+.tab-button {
+    background-color: #003366; /* Define a cor de fundo dos botões */
+    color: #FFFFFF; /* Define a cor do texto como branco */
+    border: none; /* Remove bordas padrão */
+    padding: 15px 30px; /* Adiciona padding interno */
+    margin: 0 5px; /* Adiciona margem lateral de 5px */
+    cursor: pointer; /* Muda o cursor para pointer ao passar o mouse */
+    font-size: 1.1em; /* Define o tamanho da fonte */
+    border-radius: 5px 5px 0 0; /* Arredonda os cantos superiores */
+    transition: background-color 0.3s; /* Adiciona transição suave para mudanças de cor */
+}
+
+/* Estilos para hover nos botões de aba */
+.tab-button:hover {
+    background-color: #004488; /* Muda a cor de fundo ao passar o mouse */
+}
+
+/* Estilos para o botão ativo */
+.tab-button.active {
+    background-color: #FFFFFF; /* Define a cor de fundo como branco para o ativo */
+    color: #001F3F; /* Define a cor do texto como azul escuro */
+}
+
+/* Conteúdo das abas */
+/* Estilos para o conteúdo das abas */
+.tab-content {
+    display: none; /* Oculta o conteúdo por padrão */
+    padding: 30px; /* Adiciona padding interno */
+    max-width: 800px; /* Define a largura máxima */
+    margin: 0 auto; /* Centraliza horizontalmente */
+}
+
+/* Estilos para o conteúdo ativo */
+.tab-content.active {
+    display: block; /* Exibe o conteúdo quando ativo */
+}
+
+/* Estilos para o título h2 dentro do conteúdo das abas */
+.tab-content h2 {
+    text-align: center; /* Centraliza o texto */
+    margin-bottom: 30px; /* Adiciona margem inferior */
+    color: #FFFFFF; /* Define a cor do texto como branco */
+}
+
+/* Seção de Receitas */
+/* Estilos para cada receita */
+.recipe {
+    background-color: #003366; /* Define a cor de fundo */
+    margin-bottom: 20px; /* Adiciona margem inferior */
+    padding: 20px; /* Adiciona padding interno */
+    border-radius: 10px; /* Arredonda os cantos */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Adiciona sombra */
+}
+
+/* Estilos para o título h3 das receitas */
+.recipe h3 {
+    color: #FFFFFF; /* Define a cor do texto como branco */
+    margin-bottom: 10px; /* Adiciona margem inferior */
+}
+
+/* Estilos para os parágrafos das receitas */
+.recipe p {
+    margin-bottom: 15px; /* Adiciona margem inferior */
+    opacity: 0.9; /* Define opacidade para 90% */
+}
+
+/* Estilos para as interações (likes e comentários) */
+.interactions {
+    display: flex; /* Usa flexbox */
+    flex-direction: column; /* Direção vertical */
+    gap: 10px; /* Espaço entre itens */
+}
+
+/* Estilos para o botão de like */
+.like-btn {
+    background-color: #001F3F; /* Define a cor de fundo */
+    color: #FFFFFF; /* Define a cor do texto */
+    border: none; /* Remove bordas */
+    padding: 10px; /* Adiciona padding */
+    border-radius: 5px; /* Arredonda os cantos */
+    cursor: pointer; /* Cursor pointer */
+    transition: background-color 0.3s; /* Transição suave */
+    font-size: 1em; /* Tamanho da fonte */
+}
+
+/* Estilos para hover no botão de like */
+.like-btn:hover {
+    background-color: #FF0000; /* Muda para vermelho ao passar o mouse */
+}
+
+/* Estilos para a seção de comentários */
+.comments {
+    background-color: #001F3F; /* Define a cor de fundo */
+    padding: 10px; /* Adiciona padding */
+    border-radius: 5px; /* Arredonda os cantos */
+}
+
+/* Estilos para o título h4 dos comentários */
+.comments h4 {
+    margin-bottom: 5px; /* Adiciona margem inferior */
+    color: #FFFFFF; /* Define a cor do texto */
+}
+
+/* Estilos para o textarea dos comentários */
+.comments textarea {
+    width: 100%; /* Largura total */
+    height: 60px; /* Altura fixa */
+    background-color: #003366; /* Cor de fundo */
+    color: #FFFFFF; /* Cor do texto */
+    border: 1px solid #001F3F; /* Borda sólida */
+    border-radius: 5px; /* Arredonda os cantos */
+    padding: 5px; /* Padding interno */
+    resize: vertical; /* Permite redimensionar verticalmente */
+}
+
+/* Estilos para o botão de enviar comentários */
+.comments button {
+    background-color: #004488; /* Cor de fundo */
+    color: #FFFFFF; /* Cor do texto */
+    border: none; /* Remove bordas */
+    padding: 8px 15px; /* Padding */
+    border-radius: 5px; /* Arredonda os cantos */
+    cursor: pointer; /* Cursor pointer */
+    margin-top: 5px; /* Margem superior */
+    transition: background-color 0.3s; /* Transição */
+}
+
+/* Estilos para hover no botão de enviar */
+.comments button:hover {
+    background-color: #005599; /* Muda a cor ao passar o mouse */
+}
+
+/* Seção de Perfil */
+/* Estilos para a seção de perfil */
+.profile {
+    text-align: center; /* Centraliza o texto */
+    background-color: #003366; /* Cor de fundo */
+    padding: 30px; /* Padding */
+    border-radius: 10px; /* Arredonda os cantos */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra */
+}
+
+/* Estilos para a imagem de perfil */
+.profile-img {
+    width: 150px; /* Largura */
+    height: 150px; /* Altura */
+    border-radius: 50%; /* Forma circular */
+    margin-bottom: 15px; /* Margem inferior */
+    border: 3px solid #FFFFFF; /* Borda branca */
+}
+
+/* Estilos para o título h3 do perfil */
+.profile h3 {
+    color: #FFFFFF; /* Cor do texto */
+    margin-bottom: 10px; /* Margem inferior */
+}
+
+/* Estilos para o parágrafo do perfil */
+.profile p {
+    opacity: 0.9; /* Opacidade */
+    margin-bottom: 20px; /* Margem inferior */
+}
+
+/* Estilos para o botão de editar perfil */
+.edit-btn {
+    background-color: #004488; /* Cor de fundo */
+    color: #FFFFFF; /* Cor do texto */
+    border: none; /* Remove bordas */
+    padding: 10px 20px; /* Padding */
+    border-radius: 5px; /* Arredonda os cantos */
+    cursor: pointer; /* Cursor pointer */
+    transition: background-color 0.3s; /* Transição */
+}
+
+/* Estilos para hover no botão de editar */
+.edit-btn:hover {
+    background-color: #005599; /* Muda a cor ao passar o mouse */
+}
+
+/* Responsividade */
+/* Media query para telas menores que 600px */
+@media (max-width: 600px) {
+    .tabs {
+        flex-direction: column; /* Muda para direção vertical */
+    }
+    
+    .tab-button {
+        margin: 5px 0; /* Margem vertical */
+        border-radius: 5px; /* Arredonda todos os cantos */
+    }
+    
+    .interactions {
+        flex-direction: column; /* Mantém direção vertical */
+    }
+}
